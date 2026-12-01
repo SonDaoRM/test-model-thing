@@ -1,4 +1,5 @@
 # Test-Model-Thing (TMT)
+https://www.youtube.com/watch?v=nh9-oOiwhsM&list=TLPQMzAxMTIwMjbYqBdCw_SR8w&index=6
 
 [Architectural Video (Nov '26)](https://youtu.be/nh9-oOiwhsM)
 
